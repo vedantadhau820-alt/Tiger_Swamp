@@ -1,0 +1,25 @@
+{
+  "name": "Tiger Swamp",
+  "short_name": "Tiger Swamp",
+  "description": "Play Tiger Swamp.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#10251b",
+  "theme_color": "#183b2a",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
